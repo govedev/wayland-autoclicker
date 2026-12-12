@@ -1,0 +1,13 @@
+[package]
+name = "autoclicker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+evdev = "0.12"
+signal-hook = "0.3"
+
+[profile.release]
+opt-level = 3
+strip = true
