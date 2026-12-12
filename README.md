@@ -62,3 +62,7 @@ pkill autoclicker         # salir (o Ctrl+C en la terminal)
 ```
 
 Truco: asigna `pkill -USR1 autoclicker` a un atajo de teclado en tu escritorio (GNOME, KDE, Hyprland, Sway…) para pausar y reanudar con una tecla.
+
+## Licencia
+
+[MIT](LICENSE)
